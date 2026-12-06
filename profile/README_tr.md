@@ -12,6 +12,8 @@ Octacity, gönüllülük esasına dayanan bağımsız bir açık kaynak mühendi
 
 Faydalı yazılımların, kalıcı profesyonel ilişkilerin ve yeni fırsatların; insanlara birlikte çalışabilecekleri ortam, bağımsızlık ve zaman tanındığında ortaya çıktığına inanıyoruz. Octacity bu ortamı sağlar.
 
+[Vizyonumuz hakkında daha fazlası →](https://github.com/octacity-org/.github/blob/main/ABOUT_tr.md)
+
 ## Nasıl Çalışıyoruz
 
 - **Bağımsız ekipler.** Ekipler kendi yönlerini, teknik kararlarını ve süreçlerini belirler; geliştirdikleri işin sahipliğini üstlenir.
