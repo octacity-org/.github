@@ -11,6 +11,8 @@
 Octacity is an independent, volunteer-driven open-source engineering community. People from different disciplines come together to build and maintain projects that solve real problems, serve real users, and keep evolving long after the first commit.
  
 We believe useful software, lasting professional relationships, and new opportunities emerge when people have the environment, independence, and time to work together. Octacity provides that environment.
+
+[Read more about our vision →](https://github.com/octacity-org/.github/blob/main/ABOUT.md)
  
 ## How We Work
  
