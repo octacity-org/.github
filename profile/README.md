@@ -1,11 +1,6 @@
 <p align="right"><a href="https://github.com/octacity-org/.github/blob/main/profile/README_tr.md">Türkçe</a></p>
 
 # Octacity
-
-**Independent teams. Shared engineering. Open source.**
-
-[Website](https://octacity.tech) · [Projects](…) · [Membership](…) · [Community Guidelines](…)
-# Octacity
  
 **Independent teams. Shared engineering. Open source.**
  
