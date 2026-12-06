@@ -1,189 +1,44 @@
 # Octacity
-
-Octacity is an open-source community organized around eight main teams. It provides a long-term environment where members can build, maintain, and contribute to projects together.
-
-The community focuses on projects that continue beyond short events, temporary groups, or one-time demonstrations. Projects are expected to develop through active contribution, maintenance, documentation, discussion, and shared responsibility.
-
-Organization-wide governance, contribution guidelines, security policies, support information, and community standards can be found in the [Octacity community files repository](https://github.com/octacity-org/.github).
-
-Octacity welcomes new members. Information about joining can be found in the [membership repository](https://github.com/octacity-org/membership).
-
-## Organization
-
-Octacity is represented by eight main teams.
-
-Each team must have at least two members, with no fixed upper limit. Teams may grow, reorganize responsibilities, and create subteams for particular projects or areas of work.
-
-Subteams do not replace the main structure. Octacity continues to be represented by its eight main teams regardless of how work is divided internally.
-
-## Projects and Repositories
-
-Teams create and maintain repositories under the Octacity organization.
-
-The team responsible for a repository becomes its maintaining team. It guides the project's direction and continued development by:
-
-* Defining its goals and scope
-* Planning development
-* Reviewing issues and pull requests
-* Making technical and organizational decisions
-* Maintaining documentation
-* Managing releases and ongoing maintenance
-
-The maintaining team is responsible for the repository, but members of other teams are encouraged to contribute wherever their knowledge or interests are useful.
-
-Projects may also be developed collaboratively by multiple teams.
-
-## Long-Term Development
-
-Octacity prioritizes projects that community members can actively contribute to over time.
-
-Projects do not need to begin as large or complex systems. A small project with a clear purpose, active maintainers, and room for continued improvement is often more valuable than an ambitious project that cannot be sustained.
-
-Long-term work may include:
-
-* Adding and improving features
-* Fixing bugs
-* Refining architecture
-* Maintaining dependencies
-* Improving documentation
-* Testing and reliability work
-* Supporting users and contributors
-* Researching new approaches
-
-## Areas of Contribution
-
-Participation is not limited to programming. Depending on the project, members may contribute through:
-
-* Software development
-* User interface and product design
-* Testing and quality assurance
-* Documentation and technical writing
-* Research and experimentation
-* Infrastructure and deployment
-* Project planning and coordination
-* Community support
-* Code and design review
-* Mentorship
-
-## Open Source and Public Contributions
-
-Octacity projects are developed openly whenever practical. Repositories, source code, documentation, issues, and project discussions should remain publicly accessible unless there is a specific reason otherwise.
-
-Most development is coordinated through Octacity's teams, but people outside the organization may still explore repositories, report bugs, join discussions, and contribute to projects that accept public contributions.
-
-Each repository defines its own contribution policy. It may be:
-
-* Open for general public contributions
-* Open for selected types of contributions
-* Temporarily focused on internal development
-* Maintained mainly by its assigned team
-
-The repository README and contribution guidelines should clearly describe its current status.
-
-## Membership and Public Contribution
-
-Membership and public contribution are separate forms of participation.
-
-Members belong to one of Octacity's teams and take part in the community's internal organization and long-term project work.
-
-Public contributors do not need to be members. Anyone may contribute to repositories that welcome outside contributions, provided they follow the repository's guidelines and the Octacity Code of Conduct.
-
-Contributing publicly does not automatically provide membership, though consistent participation may help someone become more involved with the community.
-
-People interested in joining should review the [membership repository](https://github.com/octacity-org/membership).
-
-## Project Proposals
-
-New projects are normally proposed and developed through one of the main teams.
-
-A project proposal should:
-
-* Have a clear purpose
-* Be suitable for collaborative development
-* Have a realistic initial scope
-* Provide value as an open-source project
-* Allow room for continued contribution and maintenance
-* Avoid unnecessarily duplicating an existing project
-* Have a team prepared to maintain it over time
-
-A proposal should explain both how the project will begin and how it can remain active after its initial implementation.
-
-## Community Goals
-
-Octacity aims to:
-
-* Build useful and maintainable open-source projects
-* Provide a stable environment for long-term collaboration
-* Give members experience working in real project teams
-* Help contributors learn through practical participation
-* Encourage collaboration across teams and disciplines
-* Make technical decisions and development processes visible
-* Share knowledge across the community
-* Help members take on greater responsibility over time
-
-## Community Principles
-
-### Build Openly
-
-Project progress, technical discussions, and important decisions should be publicly documented whenever practical.
-
-### Maintain What We Build
-
-Creating a repository is only the beginning. Teams should consider maintenance, documentation, reliability, and future contributors.
-
-### Learn Through Participation
-
-Members improve by working on real problems, reviewing existing work, and collaborating with others.
-
-### Give Teams Flexibility
-
-Teams may organize their members, responsibilities, projects, and subteams according to their needs.
-
-### Collaborate Across Teams
-
-A project's maintaining team provides direction, but knowledge and contributions should move freely throughout the community.
-
-### Prefer Sustainable Progress
-
-Projects should develop through realistic, reviewable, and maintainable steps rather than unnecessary complexity.
-
-### Respect Contributors
-
-Technical disagreement is welcome, but discussion must remain constructive and focused on the work.
-
-## Contributing
-
-To contribute publicly:
-
-1. Explore the repositories under the Octacity organization.
-2. Check whether the repository currently accepts public contributions.
-3. Read its documentation and contribution guidelines.
-4. Review open issues and discussions.
-5. Discuss significant changes before beginning implementation.
-6. Submit the contribution through the process defined by the repository.
-
-Before participating, please review:
-
-* [Contributing Guidelines](CONTRIBUTING.md)
-* [Code of Conduct](CODE_OF_CONDUCT.md)
-* [Security Policy](SECURITY.md)
-
-Individual repositories may define additional requirements.
-
-## Mentorship
-
-Experienced members and external mentors may support teams by reviewing work, helping define realistic scopes, providing technical guidance, and sharing experience.
-
-Mentorship should help contributors understand problems and develop independent judgment. It is not intended to replace their work or responsibility.
-
-## Communication
-
-Project-related communication should take place through GitHub issues, pull requests, discussions, and repository documentation whenever practical.
-
-Teams may use internal channels for coordination, but important information affecting a public project should be documented in the relevant repository.
-
-## Joining Octacity
-
-Octacity welcomes people interested in contributing to long-term open-source projects and participating in a collaborative community.
-
-Prospective members should review the information and application process in the [membership repository](https://github.com/octacity-org/membership).
+ 
+**Independent teams. Shared engineering. Open source.**
+ 
+[Website](https://octacity.tech) · [Projects](https://github.com/orgs/octacity-org/repositories) · [Membership](https://github.com/octacity-org/membership) · [Community Guidelines](https://github.com/octacity-org/.github)
+ 
+## About
+ 
+Octacity is an independent, volunteer-driven open-source engineering community. People from different disciplines come together to build and maintain projects that solve real problems, serve real users, and keep evolving long after the first commit.
+ 
+We believe useful software, lasting professional relationships, and new opportunities emerge when people have the environment, independence, and time to work together. Octacity provides that environment.
+ 
+## How We Work
+ 
+- **Independent teams.** Teams set their own direction, technical decisions, and processes, and take ownership of what they build.
+- **A shared ecosystem.** Projects are independent but not disconnected. One team's tool can become another's dependency, and contributors are free to work beyond their own team.
+- **Long-term ownership.** Creating a repository is only the beginning. A focused project that is maintained, documented, and tested beats an ambitious one that can't be sustained.
+- **More than code.** We welcome engineering, research, infrastructure, design, testing, writing, communications, coordination, and mentorship.
+ 
+## Our Principles
+ 
+- **Solve real problems.** Technology choices follow the problem, not the other way around.
+- **Build openly.** Code, decisions, and discussions are public whenever practical.
+- **Prefer sustainable engineering.** Every dependency and abstraction should justify its existence.
+- **Encourage independent judgment.** Question assumptions; technical disagreement is part of the work.
+- **Share knowledge.** Documentation, reviews, and mentorship are part of the job, not extras.
+ 
+## Get Involved
+ 
+**Contribute.** You don't need to be a member to contribute to our public projects. Pick a [repository](https://github.com/orgs/octacity-org/repositories), read its contribution guidelines, and send code, bug reports, docs, or ideas.
+ 
+**Join.** Members take on responsibilities, collaborate across teams, and help shape the organization. Membership is voluntary and open to anyone, whatever their institution, profession, or background. We value initiative, curiosity, and reliability. [Learn more about membership](https://github.com/octacity-org/membership).
+ 
+**Mentor.** Experienced engineers and industry professionals can support teams through guidance, reviews, and perspective, helping contributors think independently rather than doing the work for them.
+ 
+## Governance
+ 
+Governance, policies, and community standards live in our [community files](https://github.com/octacity-org/.github):
+[Code of Conduct](https://github.com/octacity-org/.github/blob/main/CODE_OF_CONDUCT.md) · [Contributing Guidelines](https://github.com/octacity-org/.github/blob/main/CONTRIBUTING.md) · [Security Policy](https://github.com/octacity-org/.github/blob/main/SECURITY.md)
+ 
+---
+ 
+**Let's build together and carry it forward.**
+ 
